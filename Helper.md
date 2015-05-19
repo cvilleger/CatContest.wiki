@@ -1,1 +1,1 @@
-@TODO : https://github.com/codacy/php-codacy-coverage
+Find an alternative to Codacy : https://github.com/codacy/php-codacy-coverage
